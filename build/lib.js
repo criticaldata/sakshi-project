@@ -28,7 +28,7 @@ const SITE = {
   name: 'SAKSHI',
   longName: 'Structured Accountability through Knowledge, Scrutiny, and Health Integrity',
   repoUrl: 'https://github.com/nikjaiswal/sakshi-site',
-  email: 'njaiswal@mit.edu',
+  email: 'criticaldata@mit.edu',
   paper: {
     authors: 'Al-Louzi R, Ali HN, Bank AMC, Celi LA, Cocucci C, Gameiro R, Gorijavolu R, Jaiswal N, et al.',
     title: 'SAKSHI: A Community-Operated Investigative Platform for Accountability in Clinical AI Deployment',
